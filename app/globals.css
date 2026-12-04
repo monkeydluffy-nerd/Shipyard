@@ -475,6 +475,73 @@ a {
   padding: 8% 14%;
 }
 
+.loading-state {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 8% 14%;
+}
+
+.loading-state__mark {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  margin-bottom: 30px;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--ink);
+  color: var(--accent);
+  font-family: Georgia, serif;
+  font-size: 22px;
+}
+
+.loading-state h1 {
+  margin: 18px 0 30px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(44px, 6vw, 70px);
+  font-weight: 400;
+  letter-spacing: -0.06em;
+  line-height: 1;
+}
+
+.loading-state__bar {
+  width: 112px;
+  height: 2px;
+  overflow: hidden;
+  background: var(--line);
+}
+
+.loading-state__bar::after {
+  display: block;
+  width: 45%;
+  height: 100%;
+  background: #788a3d;
+  content: "";
+  animation: loading-progress 1.2s ease-in-out infinite alternate;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+@keyframes loading-progress {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(125%);
+  }
+}
+
 .not-found .wordmark {
   margin-bottom: 110px;
 }

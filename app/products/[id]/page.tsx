@@ -17,8 +17,6 @@ type ProductPageProps = {
   params: Promise<{ id: string }>;
 };
 
-export const instant = false;
-
 export async function generateMetadata({
   params,
 }: ProductPageProps): Promise<Metadata> {
