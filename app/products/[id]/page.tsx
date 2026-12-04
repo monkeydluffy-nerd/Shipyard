@@ -1,10 +1,42 @@
+import type { Metadata } from "next";
+import dynamic from "next/dynamic";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import Image from "next/image";
 import { getProduct, products } from "../../data/products";
+
+const Reviews = dynamic(() => import("./Reviews"), {
+  loading: () => (
+    <div className="reviews-loading" role="status" aria-live="polite">
+      Loading trail notes…
+    </div>
+  ),
+});
 
 type ProductPageProps = {
   params: Promise<{ id: string }>;
 };
+
+export const instant = false;
+
+export async function generateMetadata({
+  params,
+}: ProductPageProps): Promise<Metadata> {
+  const { id } = await params;
+  const product = getProduct(id);
+
+  if (!product) {
+    return {
+      title: "Product not found | ShipYard",
+      description: "This product could not be found in the ShipYard collection.",
+    };
+  }
+
+  return {
+    title: `${product.name} | ShipYard`,
+    description: product.description,
+  };
+}
 
 export function generateStaticParams() {
   return products.map((product) => ({ id: product.id }));
@@ -32,12 +64,14 @@ export default async function ProductPage({ params }: ProductPageProps) {
       </header>
 
       <article className="product-detail">
-        <div
-          className="product-detail__image"
-          role="img"
-          aria-label={product.imageAlt}
-          style={{ backgroundImage: `url("${product.image}")` }}
-        >
+        <div className="product-detail__image">
+          <Image
+            src={product.image}
+            alt={product.imageAlt}
+            fill
+            sizes="(max-width: 700px) 90vw, 50vw"
+            priority
+          />
           {product.badge && (
             <span className="product-card__badge">{product.badge}</span>
           )}
@@ -55,6 +89,8 @@ export default async function ProductPage({ params }: ProductPageProps) {
           </p>
         </div>
       </article>
+
+      <Reviews productName={product.name} />
 
       <footer className="site-footer">
         <Link className="wordmark" href="/">

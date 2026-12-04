@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import type { Product } from "../data/products";
 
 type ProductCardProps = {
@@ -8,12 +9,14 @@ type ProductCardProps = {
 export default function ProductCard({ product }: ProductCardProps) {
   return (
     <Link className="product-card" href={`/products/${product.id}`}>
-      <div
-        className="product-card__image"
-        role="img"
-        aria-label={product.imageAlt}
-        style={{ backgroundImage: `url("${product.image}")` }}
-      >
+      <div className="product-card__image">
+        <Image
+          className="product-card__photo"
+          src={product.image}
+          alt={product.imageAlt}
+          fill
+          sizes="(max-width: 440px) 50vw, (max-width: 700px) 45vw, (max-width: 1050px) 33vw, 25vw"
+        />
         {product.badge && (
           <span className="product-card__badge">{product.badge}</span>
         )}
