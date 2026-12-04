@@ -17,8 +17,7 @@ export const products: Product[] = [
     price: 89,
     description:
       "A lightweight, weather-ready daypack with a considered place for everything. Built for the long way round.",
-    image:
-      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=1200&q=85",
+    image: "/products/ridge-daypack.webp",
     imageAlt: "Olive hiking backpack resting outdoors",
     badge: "Bestseller",
   },
@@ -29,8 +28,7 @@ export const products: Product[] = [
     price: 34,
     description:
       "Double-wall stainless steel keeps your coffee warm and your water cold, from first light to last trailhead.",
-    image:
-      "https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=1200&q=85",
+    image: "/products/summit-bottle.webp",
     imageAlt: "Reusable stainless steel water bottle",
   },
   {
@@ -40,8 +38,7 @@ export const products: Product[] = [
     price: 28,
     description:
       "A breathable, broken-in cap with an adjustable fit and a little extra shade for the miles ahead.",
-    image:
-      "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=1200&q=85",
+    image: "/products/trailhead-cap.webp",
     imageAlt: "Classic cap in a neutral outdoor setting",
     badge: "New",
   },
@@ -52,8 +49,7 @@ export const products: Product[] = [
     price: 56,
     description:
       "Soft, adjustable light for late dinners, slow mornings, and finding your way back to the tent.",
-    image:
-      "https://images.unsplash.com/photo-1504851149312-7a075b496cc7?auto=format&fit=crop&w=1200&q=85",
+    image: "/products/camp-light.webp",
     imageAlt: "Warm light at a campsite after sunset",
   },
   {
@@ -63,8 +59,7 @@ export const products: Product[] = [
     price: 18,
     description:
       "Three pocket-sized notebooks for trail maps, passing thoughts, and the places you want to remember.",
-    image:
-      "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1200&q=85",
+    image: "/products/field-notes.webp",
     imageAlt: "Open notebook ready for a handwritten note",
   },
   {
@@ -74,8 +69,7 @@ export const products: Product[] = [
     price: 64,
     description:
       "Room for the essentials and then some, in a sturdy canvas carryall made to leave town on a whim.",
-    image:
-      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=1200&q=85",
+    image: "/products/weekender-tote.webp",
     imageAlt: "Durable canvas bag ready for a weekend away",
     badge: "Staff pick",
   },
@@ -86,8 +80,7 @@ export const products: Product[] = [
     price: 72,
     description:
       "Light, packable support for steep climbs and steady descents. Adjust the fit in a few quick turns.",
-    image:
-      "https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=1200&q=85",
+    image: "/products/trek-poles.webp",
     imageAlt: "Hikers following a mountain trail",
   },
   {
@@ -97,8 +90,7 @@ export const products: Product[] = [
     price: 24,
     description:
       "A soft merino blend that keeps feet comfortable on the trail and warm around the fire.",
-    image:
-      "https://images.unsplash.com/photo-1586350977771-b3b0abd50c82?auto=format&fit=crop&w=1200&q=85",
+    image: "/products/wool-camp-socks.webp",
     imageAlt: "Cozy knit wool socks",
   },
 ];
