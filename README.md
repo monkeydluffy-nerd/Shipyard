@@ -8,7 +8,9 @@ A thoughtfully curated catalog of outdoor gear, built with Next.js and TypeScrip
 
 ## Lighthouse
 
-**Mobile Performance: 95/100** on the production static export (Lighthouse CLI; repeated local runs scored 90 and 95). The GitHub Pages environment currently only permits deployment from `main`, so the live URL will publish after this PR is merged and will then be measured there.
+**Mobile Performance: 100/100** on the production static export (Lighthouse 13.7.0, local mobile audit). This score is from the built static export, not the live URL. The GitHub Pages environment currently only permits deployment from `main`, so the live URL will publish after this PR is merged and will then be measured there.
+
+![Lighthouse mobile report for the production static export](./screenshots/lighthouse-mobile-report.png)
 
 ## Run locally
 
