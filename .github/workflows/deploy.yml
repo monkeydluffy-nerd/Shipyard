@@ -4,7 +4,6 @@ on:
   push:
     branches:
       - main
-      - feat/shipyard-pages
   workflow_dispatch:
 
 permissions:
