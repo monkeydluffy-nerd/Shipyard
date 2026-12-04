@@ -15,6 +15,7 @@ export default function ProductCard({ product }: ProductCardProps) {
           src={product.image}
           alt={product.imageAlt}
           fill
+          priority={product.priority}
           sizes="(max-width: 440px) 50vw, (max-width: 700px) 45vw, (max-width: 1050px) 33vw, 25vw"
         />
         {product.badge && (
